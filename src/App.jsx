@@ -129,7 +129,10 @@ function App() {
 
       {/* RONDA */}
       {pantalla === "ronda" && (
-        <Ronda onFinalizar={() => setPantalla("resultado")} />
+        
+        <Ronda
+          jugadores={jugadoresConRol}
+          onFinalizar={() => setPantalla("resultado")} />
       )}
 
       {/* RESULTADOS */}

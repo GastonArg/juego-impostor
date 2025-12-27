@@ -192,3 +192,27 @@
     transform: translateY(0);
   }
 }
+
+/* ===========================
+   MODAL / POPUP
+=========================== */
+
+.modal {
+  background: #ffffff;
+  color: #222;
+  border-radius: 20px;
+  padding: 32px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease;
+}
+
+.modal h2 {
+  color: #111;
+}
+
+.modal p,
+.modal li {
+  color: #333;
+}
